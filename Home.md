@@ -29,11 +29,6 @@
 ## 기술 스택
 * NEXT.JS 등
 
------
-# 주차별 진행 상황
-* **[[1주차: 프로젝트 기획]]**
-* **[[2주차: 피그마, ERD, 기능명세서 작성]]**
-
 ------
 # 문서
 * [FitU 기능명세서](https://docs.google.com/spreadsheets/d/1nOFmAS1qJ02EGMHLbHqn51bkQ8xN_iTypqDsd3IVFys/edit?gid=0#gid=0)
