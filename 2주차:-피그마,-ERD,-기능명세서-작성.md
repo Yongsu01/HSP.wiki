@@ -25,13 +25,11 @@
 - 로그인 페이지
     
 ![로그인](https://github.com/user-attachments/assets/e18c89a0-8abe-4043-a9e5-b4724650e1a3)
-
-    
     
 - 사용자 정보 입력 페이지
+
 ![사용자입력1](https://github.com/user-attachments/assets/1f9dc8a8-2c2e-42c9-910e-0a79cdf5559f)
 
-    
 ![사용자입력2](https://github.com/user-attachments/assets/f97639c3-f0b5-46b0-a62d-93ece40c765b)
     
 - 메인 페이지
