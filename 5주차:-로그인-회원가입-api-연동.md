@@ -6,7 +6,7 @@
 
 ### 🎨 프론트엔드
 - 마이페이지 1차 퍼블리싱
-<img src="https://github.com/user-attachments/assets/0fd86964-605a-4abf-b9d4-02033aedc6e1" alt="마이페이지 1차 퍼블리싱" width="800">
+<img src="https://github.com/user-attachments/assets/0fd86964-605a-4abf-b9d4-02033aedc6e1" alt="마이페이지 1차 퍼블리싱" width="600">
 
 
 ### 🔧 백엔드
