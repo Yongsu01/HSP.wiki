@@ -8,9 +8,11 @@
 
 ### 로그인 페이지 연동
 
+<img src="https://github.com/user-attachments/assets/0b686b19-0246-4d4f-a7b1-7d0313e76203" width="800"/>
+
 ### 🎨 프론트엔드
 - 마이페이지 1차 퍼블리싱
-<img src="https://github.com/user-attachments/assets/932d3aa0-f024-404d-8298-d1dc98c8ee8f" alt="마이페이지 1차 퍼블리싱" width="600">
+<img src="https://github.com/user-attachments/assets/932d3aa0-f024-404d-8298-d1dc98c8ee8f" alt="마이페이지 1차 퍼블리싱" width="800">
 
 ### 🔧 백엔드
 * 로그인 API 개발 완료 (카카오 로그인, JWT 기반 인증 처리)
