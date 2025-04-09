@@ -4,6 +4,7 @@
 
 ### 로그인 페이지 연동
 
+
 ### 🎨 프론트엔드
 - 마이페이지 1차 퍼블리싱
 <img src="https://github.com/user-attachments/assets/932d3aa0-f024-404d-8298-d1dc98c8ee8f" alt="마이페이지 1차 퍼블리싱" width="600">
