@@ -2,6 +2,10 @@
 
 ## ✅ 공통 진행 사항
 
+### User Flow
+
+<img src="https://github.com/user-attachments/assets/85a79523-cbe7-4351-918e-3e6e366d14a6" width="800"/>
+
 ### 로그인 페이지 연동
 
 ### 🎨 프론트엔드
