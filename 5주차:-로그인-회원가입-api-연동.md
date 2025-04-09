@@ -9,7 +9,8 @@
 <img src="https://github.com/user-attachments/assets/932d3aa0-f024-404d-8298-d1dc98c8ee8f" alt="마이페이지 1차 퍼블리싱" width="600">
 
 ### 🔧 백엔드
-
+* 로그인 API 개발 완료 (카카오 로그인, JWT 기반 인증 처리)
+* 추가 정보 입력 API 개발 완료
 ---
 
 ## 🎯 6주차 목표
