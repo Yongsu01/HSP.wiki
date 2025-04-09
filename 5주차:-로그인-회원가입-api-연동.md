@@ -10,6 +10,9 @@
 
 <img src="https://github.com/user-attachments/assets/0b686b19-0246-4d4f-a7b1-7d0313e76203" width="800"/>
 
+![image](https://github.com/user-attachments/assets/7e127019-4bde-4e67-94c5-a2dce690b0f1)
+
+
 ### 🎨 프론트엔드
 - 마이페이지 1차 퍼블리싱
 <img src="https://github.com/user-attachments/assets/932d3aa0-f024-404d-8298-d1dc98c8ee8f" alt="마이페이지 1차 퍼블리싱" width="800">
