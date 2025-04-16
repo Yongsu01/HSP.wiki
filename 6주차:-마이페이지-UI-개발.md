@@ -18,8 +18,8 @@
 <img src="https://github.com/user-attachments/assets/b46cb1ff-4f1d-4268-a72c-a0e396974ee7" alt=사진7 width="550">
 
 - 프로필 변경과 프로필 히스토리 
-<img src="https://github.com/user-attachments/assets/c1c9012e-da4f-4b71-90b8-ad245d93077e" alt=사진8 width="350">
-<img src="https://github.com/user-attachments/assets/b8bca071-32b7-42b0-872a-cddda63a8135" alt=사진9 width="350">
+<img src="https://github.com/user-attachments/assets/c1c9012e-da4f-4b71-90b8-ad245d93077e" alt=사진8 width="400">
+<img src="https://github.com/user-attachments/assets/b8bca071-32b7-42b0-872a-cddda63a8135" alt=사진9 width="400">
 <img src="https://github.com/user-attachments/assets/a16f7ebd-f8c5-4b98-aa3b-1fb10c797088" alt=사진10 width="350">
 <img src="https://github.com/user-attachments/assets/6b039221-b2af-49c6-9626-18b3c8401cff" alt=사진11 width="550">
 
