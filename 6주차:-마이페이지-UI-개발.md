@@ -27,6 +27,12 @@
 ### 🔧 백엔드
 - **회원 관련 응답 코드 수정**
     - 기존 회원일 경우 `200 OK`, 신규 회원일 경우 `201 Created` 응답을 반환하도록 로직 개선
+    - **200 OK**
+      <p/><img width="800" alt="스크린샷 2025-04-14 211729" src="https://github.com/user-attachments/assets/dda0feba-c09a-46d3-9393-d6c9d7537c18" />
+
+    - **201 Created**
+      <p/><img width="800" alt="스크린샷 2025-04-14 211627" src="https://github.com/user-attachments/assets/4b39520b-2698-48c6-910e-e56864216ddb" />
+
 - **마이페이지 기능 구현**
     - **신체 정보 조회 API** 구현 완료
       <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 28 33" src="https://github.com/user-attachments/assets/95a89c50-b931-4798-907e-70aab79de3d8" />
