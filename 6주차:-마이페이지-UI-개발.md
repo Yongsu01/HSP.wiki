@@ -45,9 +45,9 @@
 
     - **신체 정보 그래프 데이터 조회 API** 구현 완료
       <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 25 09 1" src="https://github.com/user-attachments/assets/38bb3123-d939-44b4-bd1f-c07c15c0d172" />
-      
+
     - **신체 정보 수정 API** 구현 완료
-      <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 30 08" src="https://github.com/user-attachments/assets/bc34e339-12bb-4a9c-a18d-6f7e2db6910b" />
+      <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 57 19" src="https://github.com/user-attachments/assets/936ee6a8-0173-4805-a382-aa3df51c5b93" />
 
 - **마이페이지 남은 작업**
     - S3에 프로필 이미지 업로드 기능 구현 예정
