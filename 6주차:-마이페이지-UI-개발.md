@@ -9,3 +9,9 @@
     <img src="https://github.com/user-attachments/assets/92de7f97-f7e7-4057-8e6a-bfde19f03a03" alt=사진3 width="300"><br>
     <img src="https://github.com/user-attachments/assets/8e2e8b14-a39b-4430-8053-88f772055fe6" alt=사진4 width="300">
 <div>
+- 마이페이지 내 신체 정보 수정버튼
+<img src="https://github.com/user-attachments/assets/44af2665-f349-4110-bca8-ed94bae8abc9" alt=사진4 width="300">
+<img src="https://github.com/user-attachments/assets/e16bd3e1-d92b-4312-83c0-a3ec7b4cc4af" alt=사진5 width="300">
+<img src="https://github.com/user-attachments/assets/9d72097a-8b12-4bad-b0e5-e1ed3ccfb877" alt=사진6 width="300">
+<img src="https://github.com/user-attachments/assets/b46cb1ff-4f1d-4268-a72c-a0e396974ee7" alt=사진7 width="300">
+
