@@ -28,7 +28,7 @@
 - **회원 관련 응답 코드 수정**
     - 기존 회원일 경우 `200 OK`, 신규 회원일 경우 `201 Created` 응답을 반환하도록 로직 개선
     - **200 OK**
-      <p/><img width="800" alt="스크린샷 2025-04-14 211729" src="https://github.com/user-attachments/assets/dda0feba-c09a-46d3-9393-d6c9d7537c18" />
+      <p/><img width="800" alt="스크린샷 2025-04-14 211729" src="https://github.com/user-attachments/assets/4982036e-d994-4cd0-b5dc-b78ba30f2b33" />
 
     - **201 Created**
       <p/><img width="800" alt="스크린샷 2025-04-14 211627" src="https://github.com/user-attachments/assets/4b39520b-2698-48c6-910e-e56864216ddb" />
