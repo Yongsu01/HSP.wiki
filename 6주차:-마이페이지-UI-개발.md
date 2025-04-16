@@ -25,6 +25,21 @@
 <img src="https://github.com/user-attachments/assets/6b039221-b2af-49c6-9626-18b3c8401cff" alt=사진11 width="500">
 
 ### 🔧 백엔드
+- **회원 관련 응답 코드 수정**
+    - 기존 회원일 경우 `200 OK`, 신규 회원일 경우 `201 Created` 응답을 반환하도록 로직 개선
+- **마이페이지 기능 구현**
+    - **신체 정보 조회 API** 구현 완료
+      <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 28 33" src="https://github.com/user-attachments/assets/95a89c50-b931-4798-907e-70aab79de3d8" />
+
+    - **신체 정보 그래프 데이터 조회 API** 구현 완료
+      <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 25 09 1" src="https://github.com/user-attachments/assets/38bb3123-d939-44b4-bd1f-c07c15c0d172" />
+      
+    - **신체 정보 수정 API** 구현 완료
+      <p/><img width="800" alt="스크린샷 2025-04-16 오후 1 30 08" src="https://github.com/user-attachments/assets/bc34e339-12bb-4a9c-a18d-6f7e2db6910b" />
+
+- **마이페이지 남은 작업**
+    - S3에 프로필 이미지 업로드 기능 구현 예정
+    - 프론트엔드와 연동
 
 ## 🎯 7주차 목표
 
@@ -37,4 +52,8 @@
 - 메인 페이지 퍼블리싱
 
 ### 🔧 백엔드
+- 마이페이지 완성 & 프론트엔드와 연동
+- 운동 루틴 페이지 구현 시작
+- 운동 기록 api 구현
+
 
