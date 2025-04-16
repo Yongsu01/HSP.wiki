@@ -36,7 +36,7 @@
 * **추가 정보 입력 기능 구현**
     - **추가 정보 입력**
 
-      <p/><img width="800" alt="스크린샷 2025-04-16 133637" src="https://github.com/user-attachments/assets/de9fde71-287d-4287-9c62-32dc399bcefb" />
+      <p/><img width="800" alt="스크린샷 2025-04-16 133637" src="https://github.com/user-attachments/assets/fb060e59-66b6-4180-9332-da29ed99654f" />
 
 
 - **마이페이지 기능 구현**
