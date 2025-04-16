@@ -31,7 +31,7 @@
       <p/><img width="800" alt="스크린샷 2025-04-14 211729" src="https://github.com/user-attachments/assets/87a6dab6-49d0-4293-81b5-4c02cd1bb6b7" />
 
     - **201 Created**
-      <p/><img width="800" alt="스크린샷 2025-04-14 211627" src="https://github.com/user-attachments/assets/4b39520b-2698-48c6-910e-e56864216ddb" />
+      <p/><img width="800" alt="스크린샷 2025-04-14 211627" src="https://github.com/user-attachments/assets/c4ed15fe-9a58-4f85-b38a-833867631718" />
 
 * **추가 정보 입력 기능 구현**
     - **추가 정보 입력**
