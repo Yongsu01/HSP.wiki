@@ -15,13 +15,13 @@
 <img src="https://github.com/user-attachments/assets/44af2665-f349-4110-bca8-ed94bae8abc9" alt=사진4 width="350">
 <img src="https://github.com/user-attachments/assets/e16bd3e1-d92b-4312-83c0-a3ec7b4cc4af" alt=사진5 width="350"><br>
 <img src="https://github.com/user-attachments/assets/9d72097a-8b12-4bad-b0e5-e1ed3ccfb877" alt=사진6 width="350">
-<img src="https://github.com/user-attachments/assets/b46cb1ff-4f1d-4268-a72c-a0e396974ee7" alt=사진7 width="500">
+<img src="https://github.com/user-attachments/assets/b46cb1ff-4f1d-4268-a72c-a0e396974ee7" alt=사진7 width="550">
 
 - 프로필 변경과 프로필 히스토리 
 <img src="https://github.com/user-attachments/assets/c1c9012e-da4f-4b71-90b8-ad245d93077e" alt=사진8 width="350">
 <img src="https://github.com/user-attachments/assets/b8bca071-32b7-42b0-872a-cddda63a8135" alt=사진9 width="350">
 <img src="https://github.com/user-attachments/assets/a16f7ebd-f8c5-4b98-aa3b-1fb10c797088" alt=사진10 width="350">
-<img src="https://github.com/user-attachments/assets/6b039221-b2af-49c6-9626-18b3c8401cff" alt=사진11 width="350">
+<img src="https://github.com/user-attachments/assets/6b039221-b2af-49c6-9626-18b3c8401cff" alt=사진11 width="550">
 
 
 
