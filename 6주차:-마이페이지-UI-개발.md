@@ -1,5 +1,6 @@
 ## 🗓️ **보고 기간: 6주차** (2025.04.09 ~ 2025.04.15)
 
+## ✅ 공통 진행 사항
 
 ### 🎨 프론트엔드
 #### 마이페이지 2차 퍼블리싱
@@ -23,6 +24,13 @@
 <img src="https://github.com/user-attachments/assets/a16f7ebd-f8c5-4b98-aa3b-1fb10c797088" alt=사진10 width="350">
 <img src="https://github.com/user-attachments/assets/6b039221-b2af-49c6-9626-18b3c8401cff" alt=사진11 width="500">
 
+### 🔧 백엔드
 
+## 🎯 7주차 목표
 
+### ✅ 공통
+
+### 🎨 프론트엔드
+
+### 🔧 백엔드
 
