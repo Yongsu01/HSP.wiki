@@ -41,7 +41,7 @@
     * Tailwind CSS
 
 * 백엔드
-    * Next.js
+    * Spring Boot
     * MySQL
 
 ------
