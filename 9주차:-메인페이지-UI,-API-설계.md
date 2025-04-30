@@ -9,9 +9,9 @@
 <img src="https://github.com/user-attachments/assets/0f54b416-4248-4f9a-8bfa-40ed013428f6" alt=메인페이지_사진3 width="full">
 
 #### 마이페이지 3차 퍼블리싱
-<img src="https://github.com/user-attachments/assets/ddba44f2-3f7c-4e1e-9562-d1a1281f947c" alt=마이페이지_사진1 width="200">
+<img src="https://github.com/user-attachments/assets/ddba44f2-3f7c-4e1e-9562-d1a1281f947c" alt=마이페이지_사진1 width="full/3">
 
-"https://github.com/user-attachments/assets/4b9c9ea7-807d-48d8-a62f-a2d4f5a376e0"
+https://github.com/user-attachments/assets/4b9c9ea7-807d-48d8-a62f-a2d4f5a376e0
 
 
 
