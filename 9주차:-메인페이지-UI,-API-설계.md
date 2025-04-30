@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/4b9c9ea7-807d-48d8-a62f-a2d4f5a376e0
 
 #### body image 관련 API 구현
 - **S3 버킷 생성 및 연동**
-    - 이미지 업로드/삭제용 S3 버킷 생성
+    - 이미지 업로드용 S3 버킷 생성
     - 권한 설정 및 연동 완료
 - **이미지 업로드/삭제 API 구현**
     - 업로드된 이미지를 S3에 저장하고, 해당 URL을 DB에 저장
