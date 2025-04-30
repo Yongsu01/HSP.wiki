@@ -11,7 +11,8 @@
 #### 마이페이지 3차 퍼블리싱
 <img src="https://github.com/user-attachments/assets/ddba44f2-3f7c-4e1e-9562-d1a1281f947c" alt=마이페이지_사진1 width="400">
 
-https://github.com/user-attachments/assets/373f42d0-155a-46f1-baf3-0b55b974d5e3
+https://github.com/user-attachments/assets/4b9c9ea7-807d-48d8-a62f-a2d4f5a376e0
+
 
 
 ### 🔧 백엔드
@@ -35,6 +36,15 @@ https://github.com/user-attachments/assets/373f42d0-155a-46f1-baf3-0b55b974d5e3
     - URL 접속 시 이미지 확인 가능
         
         ![image](https://github.com/user-attachments/assets/33ce377b-d1ae-49a1-a86c-42b1bbfeaaf4)
+
+- **추가 정보 입력 배포 완료**
+
+![스크린샷 2025-04-30 131756](https://github.com/user-attachments/assets/fab55528-5fc3-4ff9-88f9-5fcf017d2af4)
+
+<img src="https://github.com/user-attachments/assets/ce6f007b-7db7-4588-9209-1b5b2101cf07" alt=추가정보입력1 width="full/2">
+<br>
+<img src="https://github.com/user-attachments/assets/ec44e83b-0652-4742-a25a-a82820e1baec" alt=추가정보입력2 width="full/2">
+
 ##
 
 ## 🎯 7주차 목표
