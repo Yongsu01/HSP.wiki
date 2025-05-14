@@ -17,7 +17,7 @@
 ### 🔧 백엔드
 - 운동 부위 list get api 완료
 
-  <img src="https://github.com/user-attachments/assets/fcd5be09-3bbf-4bdd-9cc5-40aabfd7e230" alt=메인페이지_사진3 height=500>
+  <img src="https://github.com/user-attachments/assets/fcd5be09-3bbf-4bdd-9cc5-40aabfd7e230" alt=메인페이지_사진3 height=700>
 
 - 루틴 추천 진행중
 
