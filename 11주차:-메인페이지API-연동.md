@@ -22,6 +22,7 @@
 - 루틴 추천 진행중
 
 - 운동 기록 api 완료
+![image](https://github.com/user-attachments/assets/eea4f53d-53ab-4314-bc9f-6890d910359c)
 
 ![image](https://github.com/user-attachments/assets/366e80e2-51f1-4590-a1dd-ba88129f7832)
 
