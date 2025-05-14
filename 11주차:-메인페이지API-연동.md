@@ -5,6 +5,7 @@
 ### 🎨 프론트엔드
 #### 마이페이지 화면 최적화
 <img src="https://github.com/user-attachments/assets/337c5c4e-944f-4630-97c5-7c2f42e0e5a0" alt=메인페이지_사진1 height=350>
+->
 <img src="https://github.com/user-attachments/assets/e6329cd1-8d56-4277-9378-33d300ba7c46" alt=메인페이지_사진2 height=350>
 
 
