@@ -10,6 +10,10 @@
 #### 마이페이지 백엔드 연동
 - 나의 신체 정보 / 그래프 진행 중
 
+#### 프로필 사진 크기 조정(추가)
+<img src="https://github.com/user-attachments/assets/c4870e44-0ed8-467b-adae-3fd9998f0228" alt=메인페이지_사진3 height=300>
+
+
 ### 🔧 백엔드
 
 
