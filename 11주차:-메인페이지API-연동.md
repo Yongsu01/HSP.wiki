@@ -23,3 +23,8 @@
 - 프로필 사진 크기 자르기
 
 ### 🔧 백엔드
+- 운동 부위 list get api 완료
+
+  ![image](https://github.com/user-attachments/assets/fcd5be09-3bbf-4bdd-9cc5-40aabfd7e230)
+
+- 루틴 추천 진행중
