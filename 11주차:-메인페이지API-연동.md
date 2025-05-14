@@ -23,6 +23,8 @@
 
 - 운동 기록 api 완료
 
+![image](https://github.com/user-attachments/assets/366e80e2-51f1-4590-a1dd-ba88129f7832)
+
 - 캘린더 api 진행중
 
 ##
