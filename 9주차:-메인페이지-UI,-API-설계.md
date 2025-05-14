@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/4b9c9ea7-807d-48d8-a62f-a2d4f5a376e0
 
 ##
 
-## 🎯 7주차 목표
+## 🎯 9주차 목표
 
 ### ✅ 공통
 
