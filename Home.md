@@ -54,3 +54,4 @@
 * npm install recharts
 * npm install react-easy-crop
 * npm install react-day-picker
+* npm install dayjs
